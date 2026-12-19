@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:3.0
+N:STA;Romain;;;
+FN:Romain STA
+ORG:Mech-I-Tronic group;US service center
+TITLE:Ingeniero de servicio al cliente EE. UU.
+TEL;TYPE=WORK,CELL:+33671450204
+EMAIL;TYPE=WORK:romain.sta@mechitronic.com
+ADR;TYPE=WORK:;;1981 Bucktail Ln;Sugar Grove;IL;60554;USA
+URL:https://www.mechitronic.com/
+X-SOCIALPROFILE;TYPE=linkedin:https://www.linkedin.com/in/romain-sta-185a47317
+END:VCARD

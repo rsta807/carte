@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Romain STA – Mech-I-Tronic group</title>
+<meta name="description" content="Romain STA – Mech-I-Tronic group, US service center">
+<style>
+  :root { --bg: #181890; --card: #23209E; --line: #3B38B8; --ink: #FFFFFF; --soft: #D3D1F7; --lime: #B4E02A; --deep: #14125E; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; line-height: 1.45; }
+  main { max-width: 460px; margin: 0 auto; padding: 24px 20px 40px; }
+  .langs { display: flex; gap: 6px; justify-content: flex-end; margin-bottom: 20px; }
+  .langs button { background: transparent; color: var(--soft); border: 1.5px solid var(--line); border-radius: 10px; padding: 6px 10px; font: 600 14px inherit; font-family: inherit; cursor: pointer; }
+  .langs button[aria-pressed="true"] { background: var(--lime); color: var(--deep); border-color: var(--lime); }
+  .logo { display: block; width: 100%; max-width: 360px; height: auto; margin: 0 0 28px; }
+  h1 { font-size: 34px; margin: 0; line-height: 1.15; }
+  .title { color: var(--soft); font-size: 18px; margin: 6px 0 2px; }
+  .org { color: var(--soft); font-size: 15px; margin: 0 0 24px; }
+  .save { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; background: var(--lime); color: var(--deep); text-decoration: none; font-weight: 700; font-size: 17px; padding: 15px; border-radius: 999px; margin-bottom: 24px; }
+  .list { background: var(--card); border-radius: 16px; overflow: hidden; }
+  .list a { display: flex; align-items: center; gap: 14px; padding: 14px 16px; color: var(--ink); text-decoration: none; border-top: 1px solid var(--line); }
+  .list a:first-child { border-top: 0; }
+  .list svg { flex: none; width: 22px; height: 22px; stroke: var(--lime); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .list small { display: block; color: var(--soft); font-size: 13px; }
+  .list span { font-size: 16px; word-break: break-word; }
+  footer { color: var(--soft); font-size: 12px; text-align: center; margin-top: 28px; }
+</style>
+</head>
+<body>
+<main>
+  <nav class="langs" aria-label="Langue">
+    <button data-l="fr">FR</button><button data-l="en">EN</button><button data-l="it">IT</button><button data-l="de">DE</button><button data-l="es">ES</button>
+  </nav>
+  <img class="logo" src="logo.png" alt="Mech-I-Tronic">
+  <h1>Romain STA</h1>
+  <p class="title" id="title"></p>
+  <p class="org">Mech-I-Tronic group – US service center</p>
+  <a class="save" id="save" href="romain-sta-fr.vcf" download>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
+    <span id="saveTxt"></span>
+  </a>
+  <div class="list">
+    <a href="tel:+33671450204"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><div><small data-t="phone"></small><span>+33 6 71 45 02 04</span></div></a>
+    <a href="mailto:romain.sta@mechitronic.com"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg><div><small>Email</small><span>romain.sta@mechitronic.com</span></div></a>
+    <a href="https://www.google.com/maps/search/?api=1&query=1981%20Bucktail%20Ln%2C%20Sugar%20Grove%2C%20IL%2060554" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg><div><small data-t="address"></small><span>1981 Bucktail Ln, Sugar Grove, IL 60554, USA</span></div></a>
+    <a href="https://www.linkedin.com/in/romain-sta-185a47317" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><div><small>LinkedIn</small><span>romain-sta</span></div></a>
+    <a href="https://www.mechitronic.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><div><small data-t="site"></small><span>mechitronic.com</span></div></a>
+  </div>
+  <footer>Mech-I-Tronic group</footer>
+</main>
+<script>
+  const T = {
+    fr: { title: "Ingénieur service client USA", save: "Ajouter à mes contacts", phone: "Téléphone", address: "Adresse", site: "Site web" },
+    en: { title: "Customer Service Engineer USA", save: "Add to my contacts", phone: "Phone", address: "Address", site: "Website" },
+    it: { title: "Ingegnere servizio clienti USA", save: "Aggiungi ai contatti", phone: "Telefono", address: "Indirizzo", site: "Sito web" },
+    de: { title: "Kundendienstingenieur USA", save: "Zu Kontakten hinzufügen", phone: "Telefon", address: "Adresse", site: "Website" },
+    es: { title: "Ingeniero de servicio al cliente EE. UU.", save: "Añadir a mis contactos", phone: "Teléfono", address: "Dirección", site: "Sitio web" }
+  };
+  function setLang(l) {
+    if (!T[l]) l = "en";
+    const t = T[l];
+    document.documentElement.lang = l;
+    document.getElementById("title").textContent = t.title;
+    document.getElementById("saveTxt").textContent = t.save;
+    document.getElementById("save").href = "romain-sta-" + l + ".vcf";
+    document.querySelectorAll("[data-t]").forEach(e => e.textContent = t[e.dataset.t]);
+    document.querySelectorAll(".langs button").forEach(b => b.setAttribute("aria-pressed", b.dataset.l === l));
+  }
+  document.querySelectorAll(".langs button").forEach(b => b.addEventListener("click", () => setLang(b.dataset.l)));
+  const asked = new URLSearchParams(location.search).get("l");
+  const browser = (navigator.language || "en").slice(0, 2).toLowerCase();
+  setLang(T[asked] ? asked : T[browser] ? browser : "en");
+</script>
+</body>
+</html>
