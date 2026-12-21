@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Email – Romain STA</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #1E1B8C; color: #fff; margin: 0; min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; padding: 24px; box-sizing: border-box; text-align: center; }
+  a { background: #B4E02A; color: #14125E; font-weight: 600; text-decoration: none; padding: 14px 28px; border-radius: 999px; }
+</style>
+</head>
+<body>
+<p>Ouverture de votre application mail…</p>
+<a id="go" href="#">Ouvrir le message</a>
+<script>
+  // Everything after the # stays on the phone: it is never sent to the server.
+  const p = new URLSearchParams(location.hash.slice(1));
+  const to = p.get("to") || "", su = p.get("su") || "", body = p.get("body") || "";
+  const url = "mailto:" + encodeURIComponent(to).replace(/%40/g, "@") + "?subject=" + encodeURIComponent(su) + "&body=" + encodeURIComponent(body);
+  document.getElementById("go").href = url;
+  location.href = url;
+</script>
+</body>
+</html>
